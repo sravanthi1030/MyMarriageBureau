@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog| Hyderabad Matrimonial - Kayastha, Telugu &amp; Dowry-Free</title>
+  <meta name="description" content="Learn about our trusted Hyderabad matchmaking bureau. We connect families with dowry-free, Kayastha &amp; Telugu matrimonial profiles across Secunderabad, Jubilee Hills &amp; Banjara Hills.">
+  <link rel="canonical" href="#">
+  <meta name="keywords" content="about Hyderabad matrimonial bureau, Kayastha matchmaking, Telugu marriage bureau, family matchmaker, dowry-free matchmaker Hyderabad">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"><style>
+     .floating-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .floating-buttons a {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #25D366; /* WhatsApp Green */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: bounce 2s infinite;
+    transition: transform 0.3s ease;
+  }
+
+  .floating-buttons a.call-button {
+    background-color: #2B6CB0; /* Blue for call */
+  }
+
+  .floating-buttons a:hover {
+    transform: scale(1.1);
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  @media (max-width: 640px) {
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+    }
+  }
+  /* navbar css style */
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 99999999;
+    background: rgba(214, 166, 40, 0.9);  /* Yellow Transparent */
+   
+  }
+  .call-mobile {
+  background: white;
+  color: black;
+  padding: 10px;
+  text-align: center;
+  border-radius: 4px;
+  margin-top: 15px;
+}
+ .menu-links {
+    display: flex;
+    gap: 20px;
+  }
+
+  .menu-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  .call-btn {
+  background: white;
+  color: black;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+  .logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: #000;
+  }
+  /* Hamburger Button */
+  .hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+  /* Mobile Sidebar */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 50vh;
+    background: #D6A628;
+    padding: 60px 20px;
+    transition: left 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .sidebar a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+  }
+   .sidebar.open {
+    left: 0;
+  }
+  
+  @media (max-width: 768px) {
+    .menu-links { display: none; }
+    .hamburger { display: block; }
+    .start-container{
+        padding-top:60px;
+        
+    }
+  }
+  
+</style>
+
+<body>
+<header class="navbar">
+ <div class="logo"><img src="https://i.postimg.cc/ht3KPQZm/625b5663-cb16-4c09-9de9-cc3c8d11e261.jpg" height="100px" width="250px"></div>
+<nav class="menu-links">
+  <a href="index.html">Home</a>
+  <a href="aboutus.html">About</a>
+  <a href="service.html">Services</a>
+  <a href="contactus.html">Contact</a>
+   <a href="reviews.html">Reviews</a>
+     <a href="ourmarriagebureaublog.html">Blog</a>
+  <button onclick="window.location.href='tel:+919676431116'" class="call-btn">Call Us</button>
+</nav>
+
+<button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<!-- MOBILE SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <a href="index.html">Home</a>
+  <a href="aboutus.html">About</a>
+  <a href="service.html">Services</a>
+  <a href="contactus.html">Contact</a>
+   <a href="reviews.html">Reviews</a>
+   <a href="ourmarriagebureaublog.html">Blog</a>
+  <a href="tel:+919676431116" class="call-mobile" stle="">📞 Call Us</a>
+</div>
+
+</header><br><br><br>
+
+  
+<!-- Spacer to prevent content being hidden under fixed header -->
+
+
+
+     <div class="floating-buttons">
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/+919676431116" target="_blank" title="Chat on WhatsApp">
+    <img src="https://img.icons8.com/ios-filled/30/ffffff/whatsapp.png" alt="WhatsApp">
+  </a>
+
+  <!-- Call Button -->
+  <a href="tel:+919676431116" class="call-button" title="Call Now">
+    <img src="https://img.icons8.com/ios-filled/30/ffffff/phone.png" alt="Call">
+  </a>
+</div>
+
+  <section class="bg-white py-16 px-6">
+    <div class=" start-container max-w-4xl mx-auto text-center">
+      <h1 class="text-3xl sm:text-5xl font-bold text-gray-800 mb-4">
+        Our Marriage Bureau Blog
+      </h1>
+      <p class="text-lg text-gray-600">
+        MyMarrageBeauro is a reputed <strong>Hyderabad-based matrimonial bureau</strong> connecting families across communities like <strong>Kayastha</strong> and <strong>Telugu</strong>—focused on <em>dowry-free, ethical matchmaking</em> for the modern generation.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-gray-100 py-12 px-6">
+    <div class="max-w-5xl mx-auto">
+    <!-- Section Heading -->
+    <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 text-center mb-10">
+      Frequently Asked Questions – Hyderabad Matrimonial Guidance
+    </h2>
+
+    <!-- FAQ Items -->
+    <div class="space-y-6">
+      
+      <!-- Question 1 -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow">
+        <h3 class="text-lg font-semibold text-pink-700 mb-2">
+          What is your matchmaking process?
+        </h3>
+        <p class="text-gray-700 text-sm">
+         Our process at <strong>My Marriage Bureau</strong> begins with a <strong>personalized consultation</strong> to understand your background, preferences, and expectations. We then conduct a thorough search within our verified database, shortlist compatible profiles, and facilitate introductions based on mutual interest. Your dedicated relationship manager guides you every step of the way.
+        </p>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow">
+        <h3 class="text-lg font-semibold text-pink-700 mb-2">
+          How do you find suitable matches?
+        </h3>
+        <p class="text-gray-700 text-sm">
+            At<strong> My Marriage Bureau</strong> , we combine a <strong>data-driven approach</strong> with the expertise of our human matchmakers. We look beyond basic criteria like age and location to prioritize compatibility in values, lifestyle, family background, and long-term goals to ensure a meaningful, lasting connection.
+          
+        </p>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow">
+        <h3 class="text-lg font-semibold text-pink-700 mb-2">
+          What is your success rate?
+        </h3>
+        <p class="text-gray-700 text-sm">
+          <strong>My Marriage Bureau</strong> is proud of our high success rate in facilitating long-term commitments. While finding the right partner takes time, we'd be happy to share <strong>testimonials and success stories</strong>from our happily married couples to illustrate our effectiveness and dedication.
+        </p>
+      </div>
+
+    </div>
+  </div>
+  </section>
+
+  <section class="bg-white py-12 px-6">
+    <div class=" max-w-5xl mx-auto ">
+      <h1 class="text-3xl font-bold text-gray-900 mb-4 text-center">Marriage Tips</h1>
+      <h2 class="text-2xl font-bold text-gray-800 mb-4 text-center">Build Your Forever: Start with These Core Principles, According to My Marriage Bureau</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!--card1-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+       Give Each Other Space to Grow
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        <strong>My Marriage Bureau</strong> recommends dedicating 15 minutes every evening to focused, screen-free conversation. Ask open-ended questions like, <strong>"What’s one thing you felt proud of today?" to ensure genuine connection.</strong>
+        </p>
+        
+      </div>
+      <!--card2-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+       Acknowledge the "Bids for Connection"
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        As an expert,<strong>My Marriage Bureau</strong> advises you to always "turn toward" your partner's small attempts to connect—a shared joke, a sigh, or a request for help. Ignoring these bids erodes trust over time.
+        </p>
+        
+      </div>
+      <!--card3-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+       Use Specific Gratitude
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        <strong>My Marriage Bureau</strong> encourages you to go beyond a generic "Thank you." Use specific gratitude, like:<strong>"Thank you for taking the time to pick up my favorite coffee; I appreciate how thoughtful you are." </strong>Specificity transforms routine tasks into acts of love.
+        </p>
+        
+      </div>
+      <!--card4-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+       Prioritize Emotional Safety
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        <strong>My Marriage Bureau</strong> advises creating a marriage where both partners feel safe to be vulnerable. Emotional safety means knowing you can share your deepest fear or mistake without being judged, mocked, or having it brought up in a future argument.
+        </p>
+        
+      </div>
+      <!--card5-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+         Be a Great Roommate
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        As <strong>My Marriage Bureau</strong> knows, resentment often builds over chores. Don't expect your partner to clean up your messes or shoulder all the invisible labor like scheduling appointments. Actively contribute to running the household to show mutual respect for each other's time and effort.
+        </p>
+        
+      </div>
+      <!--card6-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+        Avoid the "D-Word" as a Weapon
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        <strong>My Marriage Bureau </strong> strongly advises against ever threatening divorce during an argument unless you genuinely intend to follow through. Using the word as a manipulation tool erodes the foundational safety and stability of the marriage.
+        </p>
+        
+      </div>
+      <!--card7-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+       Identify Your Partner's Core Language
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        <strong>My Marriage Bureau</strong> suggests you and your partner take the Love Language quiz or discuss it openly. Is their primary language <strong>Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, or Physical Touch?</strong>
+        </p>
+        
+      </div>
+      <!--card8-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+        Translate Effort into Action
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        If your spouse's language is Acts of Service, <strong>My Marriage Bureau</strong> recommends actions like proactively emptying the dishwasher or filling their gas tank, rather than just saying "I love you." Actions speak louder than words for them!
+        </p>
+        
+      </div>
+      <!--card9-->
+       <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition mb-2">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">
+       Invest in Presence (Quality Time)
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+        If their language is Quality Time, <strong>My Marriage Bureau </strong>emphasizes that being in the same room is not enough. Spend 30 minutes together focused only on each other—a walk without phones, or deep conversation over a meal.
+        </p>
+        
+      </div>
+      
+      </div>
+    </div>
+    
+    
+  </section>
+
+  <section class="bg-gray-100 py-12 px-6">
+    <div class="max-w-5xl mx-auto grid sm:grid-cols-3 gap-6 text-center">
+      <div>
+        <h3 class="text-pink-600 text-3xl font-bold">10000+</h3>
+        <p class="text-gray-600">Successful Matches</p>
+      </div>
+      <div>
+        <h3 class="text-pink-600 text-3xl font-bold">15+</h3>
+        <p class="text-gray-600">Years of Experience</p>
+      </div>
+      <div>
+        <h3 class="text-pink-600 text-3xl font-bold">100%</h3>
+        <p class="text-gray-600">Dowry-Free Promise</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-12 px-6 text-center">
+        <h2 class="text-2xl font-bold text-gray-800 mb-4 text-center">Safety Tips</h2>
+        <!-- Trust Points Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 text-left">
+      
+      <!-- Point 1 -->
+      <div class="flex items-start space-x-4">
+        <div class="text-pink-600 text-3xl">✅</div>
+        <div>
+          <p class="text-lg font-semibold text-gray-800">Meet in a Public Place</p>
+          <p class="text-sm text-gray-600">
+            <strong>My Marriage Bureau</strong> strongly advises that your first few dates should always take place in a well-lit, public venue with other people around, such as a busy café or restaurant. Never give your home address.
+          </p>
+        </div>
+      </div>
+
+      <!-- Point 2 -->
+      <div class="flex items-start space-x-4">
+        <div class="text-pink-600 text-3xl">✅</div>
+        <div>
+          <p class="text-lg font-semibold text-gray-800">Arrange Your Own Transportation</p>
+          <p class="text-sm text-gray-600">
+           <strong>My Marriage Bureau</strong> insists that you manage your own travel to and from the date. Never accept a ride with your match on the first meeting, as this gives them control over when and where the date ends.
+          </p>
+        </div>
+      </div>
+
+      <!-- Point 3 -->
+      <div class="flex items-start space-x-4">
+        <div class="text-pink-600 text-3xl">✅</div>
+        <div>
+          <p class="text-lg font-semibold text-gray-800">Tell a Trusted Contact</p>
+          <p class="text-sm text-gray-600">
+            <strong>My Marriage Bureau</strong> recommends informing a friend or family member about the details of your date, including the person’s name, the date, the time, and the location. Arrange to check in with them afterward.
+          </p>
+        </div>
+      </div>
+
+      <!-- Point 4 -->
+      <div class="flex items-start space-x-4">
+        <div class="text-pink-600 text-3xl">✅</div>
+        <div>
+          <p class="text-lg font-semibold text-gray-800">Keep Personal Details Private Initially:</p>
+          <p class="text-sm text-gray-600">
+            <strong>My Marriage Bureau</strong> advises against sharing sensitive information like your work address, details about expensive items you own, or your specific daily routine until you have established significant trust.
+          </p>
+        </div>
+      </div>
+
+    </div>
+        
+    
+    
+  </section>
+  <section class="bg-gray-100 py-12 px-6">
+     <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-2xl sm:text-5xl font-bold text-gray-800 mb-4">
+        From Matching to Marriage: The My Marriage Bureau Blog.
+      </h1>
+      <p class="text-lg text-gray-600">
+        For My Marriage Bureau, marriage is the beautiful culmination of two individual journeys merging into one shared destiny. We envision marriages that thrive on mutual respect, intellectual companionship, and enduring love. Our commitment extends far beyond the successful match; we equip our couples with the knowledge (through our expert advice and blogs) to sustain that happiness for a lifetime. When you partner with My Marriage Bureau, you are gaining access to a highly trusted network and a dedicated team focused entirely on achieving one singular goal: your successful, happy, and permanent union.
+      </p>
+    </div>
+  </section>
+
+ 
+  <section class="bg-pink-50 py-12 px-6 text-center">
+    <h2 class="text-2xl font-bold text-gray-800 mb-2">Ready to Begin?</h2>
+    <p class="text-gray-600 mb-6">Join 500+ satisfied families who’ve found their perfect match.</p>
+    <a href="contactus.html" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-full text-lg font-semibold">
+      Start Your Matchmaking Journey
+    </a>
+  </section>
+<footer style="background:rgba(214, 166, 40, 0.9); color:black;  padding:40px 20px;">
+  <div style="display:grid; color:black; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:20px;">
+
+    <div>
+      <h3 style="margin-bottom:10px; color:red; font-size:25px; font-weight:bold;">Marriage Bureau Services</h3>
+      <ul style="list-style:none; color:blue; padding:0;">
+               
+         <li><a href="arrangemarriageservice.html" style="  text-decoration:none;">arrange marriage service</a></li>
+           <li><a href="AryaVysyamarriagebureauHyderabad.html" style=" text-decoration:none;">AryaVysya marriage bureau Hyderabad</a></li>
+            <li><a href="BestMarriageBureauHyderabad.html" style=" text-decoration:none;">Best Marriage Bureau Hyderabad</a></li>
+            <li><a href="Besttelugumatchmakerinhyderabad.html" style=" text-decoration:none;">Best telugu matchmaker in hyderabad</a></li>
+             <li><a href="BrahminmarriagebureauHyderabad.html" style=" text-decoration:none;">Brahmin marriage bureau Hyderabad</a></li>
+              <li><a href="ChristianmarriagebureauHyderabad.html" style=" text-decoration:none;">Christian marriage bureau Hyderabad</a></li>
+                <li><a href="doctormarriagebureauHyderabad.html" style=" text-decoration:none;">doctor marriage bureau Hyderabad</a></li>
+                       <li><a href="educatedmatchesHyderabadmarriagebureau.html" style=" text-decoration:none;">educated matches Hyderabad marriage bureau</a></li>
+                        <li><a href="Femaletelugumatchmakerinhyderabad.html" style=" text-decoration:none;">Female telugu matchmaker in hyderabad</a></li>
+                        
+                            
+                                <li><a href="GovtemployeemarriagebureauHyderabad.html" style=" text-decoration:none;">Govt employee marriage bureau Hyderabad</a></li>
+                                   <li><a href="HyderabadBrideandGroom.html" style="text-decoration:none;">Hyderabad Bride and Groom</a></li>
+                                     <li><a href="HyderabadBrideSearch.html" style=" text-decoration:none;">Hyderabad Bride Search</a></li>
+                                     <li><a href="HyderabadCompatibilityMatch.html" style=" text-decoration:none;">Hyderabad Compatibility Match</a></li>
+                                     <li><a href="HyderabadDivorceeMatrimony.html" style=" text-decoration:none;">Hyderabad Divorcee Matrimony</a></li>
+                                      <li><a href="HyderabadGroomHunt.html" style=" text-decoration:none;">Hyderabad Groom Hunt</a></li>
+                                       <li><a href="HyderabadIntercasteMarriageBureau.html" style=" text-decoration:none;">Hyderabad Intercaste Marriage Bureau</a></li>
+                                       <li><a href="HyderabadMarriageAgency.html" style="text-decoration:none;">Hyderabad Marriage Agency</a></li>
+                                       <li><a href="marriagebureauinvisakhapatnam.html" style="text-decoration:none;">marriage bureau in Visakhapatnam</a></li>
+                                       <li><a href="Vijayawadamarriagebureau.html" style="text-decoration:none;">marriage bureau in vijaywada</a></li>
+       
+      </ul>
+    </div>
+
+    <div>
+      <h3 style="margin-bottom:10px;  color:red; font-size:25px; font-weight:bold; ">Bride &amp; Groom Search</h3>
+      <ul style="list-style:none;   color:blue;  padding:0;">
+          <li><a href="HyderabadMarriageConsultant.html" style=" text-decoration:none;">Hyderabad Marriage Consultant</a></li>
+            <li><a href="HyderabadMatchmakingService.html" style="text-decoration:none;">Hyderabad Matchmaking Service</a></li>
+             <li><a href="HyderabadMatrimonialServices.html" style=" text-decoration:none;">Hyderabad Matrimonial Services</a></li>
+               <li><a href="IndianmatrimonialHyderabad.html" style="text-decoration:none;">Indian matrimonial Hyderabad</a></li>
+               <li><a href="inter-castemarriagebureauHyderabad.html" style=" text-decoration:none;">inter-caste marriage bureau Hyderabad</a></li>
+               <li><a href="JainmarriagebureauHyderabad.html" style=" text-decoration:none;">Jain marriage bureau Hyderabad</a></li>
+                 <li><a href="localmarriagebureaunearmeHyderabad.html" style=" text-decoration:none;">local marriage bureau near me Hyderabad</a></li>
+                  <li><a href="marriageagencyHyderabad.html" style=" text-decoration:none;">marriage agency Hyderabad</a></li>
+                   <li><a href="MarriageBureauHyderabad.html" style=" text-decoration:none;">Marriage Bureau Hyderabad</a></li>
+                     <li><a href="MarriageBureauinAdilabad.html" style=" text-decoration:none;">Marriage Bureau in Adilabad</a></li>
+                      <li><a href="marriagebureauinAmeerpet.html" style=" text-decoration:none;">marriage bureau in Ameerpet</a></li>
+                        <li><a href="marriagebureauinDilsukhnagar.html" style="text-decoration:none;">marriage bureau in Dilsukhnagar</a></li>
+                             <li><a href="marriagebureauinGachibowli.html" style="text-decoration:none;">marriage bureau in Gachibowli</a></li>
+                                <li><a href="marriagebureauinHitechCity.html" style="text-decoration:none;">marriage bureau in HitechCity</a></li>
+                               
+                                  <li><a href="MarriageBureauinJagtial.html" style="text-decoration:none;">Marriage Bureau in Jagtial</a></li>
+                                   <li><a href="MarriageBureauinKarimnagar.html" style=" text-decoration:none;">Marriage Bureau in Karimnagar</a></li>
+                                    <li><a href="MarriageBureauinKhammam.html" style=" text-decoration:none;">Marriage Bureau in Khammam</a></li>
+                                    <li><a href="MarriageBureauinKothagudem.html" style="text-decoration:none;">MarriageBureauinKothagudem</a></li>
+                                     <li><a href="marriagebureauinKukatpally.html" style=" text-decoration:none;">marriage bureau in Kukatpally</a></li>
+                                       <li><a href="marriagebureauinMadhapur.html" style="text-decoration:none;">marriage bureau in Madhapur</a></li>
+                                       <li><a href="MarriageBureauinMahabubnagar.html" style="text-decoration:none;">Marriage Bureau in Mahabubnagar</a></li>
+                                        <li><a href="MarriageBureauinMancherial.html" style=" text-decoration:none;">Marriage Bureau in Mancherial</a></li>
+                                            <li><a href="Telugumatrimony.html" style="text-decoration:none;">Telugu matrimony</a></li>
+                                              <li><a href="top10marriagebureausinHyderabad.html" style=" text-decoration:none;">top 10 marriage bureaus in Hyderabad</a></li>
+                    
+                       <li><a href="trustedmarriagebureauHyderabad.html" style="text-decoration:none;">trusted marriage bureau Hyderabad</a></li>
+                        <li><a href="VerifiedMarriageBureauHyderabad.html" style=" text-decoration:none;">Verified Marriage Bureau Hyderabad</a></li>
+                         <li><a href="weddingbureau.html" style="text-decoration:none;">wedding bureau</a></li>
+                            <li><a href="YadavmarriagebureauHyderabad.html" style=" text-decoration:none;">YadavmarriagebureauHyderabad</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 style="margin-bottom:10px; color:red; font-size:25px; font-weight:bold; ">Marriage Agency &amp; Consultants</h3>
+      <ul style="list-style:none;  color:blue;  padding:0;">
+        <li><a href="marriagebureauinMehdipatnam.html" style=" text-decoration:none;">marriage bureau in Mehdipatnam</a></li>
+           <li><a href="MarriageBureauinNalgonda.html" style=" text-decoration:none;">Marriage Bureau in Nalgonda</a></li>
+            <li><a href="MarriageBureauinNizamabad.html" style=" text-decoration:none;">Marriage Bureau in Nizamabad</a></li>
+            <li><a href="marriagebureauinSecunderabad.html" style=" text-decoration:none;">marriage bureau in Secunderabad</a></li>
+            
+            <li><a href="MarriageBureauinSiddipet.html" style="text-decoration:none;">Marriage Bureau in Siddipet</a></li>
+             <li><a href="MarriageBureauinSuryapet.html" style=" text-decoration:none;">Marriage Bureau in Suryapet</a></li>
+              <li><a href="MarriageBureauinWarangal.html" style=" text-decoration:none;">Marriage Bureau in Warangal</a></li>
+               <li><a href="marriagebureauwithregistrationinHyderabad.html" style="text-decoration:none;">marriage bureau with registration in Hyderabad</a></li>
+             
+                    <li><a href="matchmakingHyderabad.html" style="text-decoration:none;">matchmaking Hyderabad</a></li>
+                     <li><a href="matrimonialbureauHyderabad.html" style=" text-decoration:none;">matrimonial bureau Hyderabad</a></li>
+             
+                           <li><a href="MuslimmarriagebureauinHyderabad.html" style=" text-decoration:none;">Muslim marriage bureau in Hyderabad</a></li>
+                   
+          <li><a href="NRImarriagebureauinHyderabad.html" style=" text-decoration:none;">NRI marriage bureau in Hyderabad</a></li>
+          <li><a href="offlinemarriagebureauinHyderabad.html" style="text-decoration:none;">offline marriage bureau in Hyderabad</a></li>
+          <li><a href="partnersearchHyderabad.html" style=" text-decoration:none;">partner search Hyderabad</a></li>
+          <li><a href="PremiumMarriageBureauHyderabad.html" style=" text-decoration:none;">Premium Marriage Bureau Hyderabad</a></li>
+            <li><a href="ReddymarriagebureauHyderabad.html" style=" text-decoration:none;">Reddy marriage bureau Hyderabad</a></li>
+                <li><a href="secondmarriagebureauHyderabad.html" style=" text-decoration:none;">second marriage bureau Hyderabad</a></li>
+                
+                  <li><a href="shaadibureauHyderabad.html" style=" text-decoration:none;">shaadi bureau Hyderabad</a></li>
+                <li><a href="SindhimarriagebureauHyderabad.html" style=" text-decoration:none;">Sindhi marriage bureau Hyderabad</a></li>
+                 <li><a href="softwareprofessionalmatrimonialHyderabad.html" style=" text-decoration:none;">software professional matrimonial Hyderabad</a></li>
+                 <li><a href="STmarriagebureauHyderabad.html" style=" text-decoration:none;">ST marriage bureau Hyderabad</a></li>
+               
+        
+            
+        
+        <!-- Yahan baaki ke updated keywords add karenge -->
+      </ul>
+    </div>
+
+    <div>
+      <h3 style="margin-bottom:10px; color:red; font-size:25px; font-weight:bold;">Quick Links</h3>
+      <ul style="list-style:none;  color:blue;  padding:0;">
+        <li><a href="index.html" style=" text-decoration:none;">Home</a></li>
+        <li><a href="aboutus.html" style=" text-decoration:none;">About Us</a></li>
+        <li><a href="service.html" style=" text-decoration:none;">Services</a></li>
+        <li><a href="contactus.html" style=" text-decoration:none;">Contact</a></li>
+      </ul><br> <br>
+      <p style="color:blue;"> Branch 1 - First Floor Shop, No 1, 4-112, beside BBR Hospital, Ferozguda, Balanagar, Hyderabad, Telangana 500011</p>
+       <p style="color:blue;">Branch 2 -  Shop No 9, RTO Office, opposite to Kondapur, Kondapur, Raghavendra Colony, Hafeezpet, Hyderabad, Telangana 500084</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d60882.55659675848!2d78.40107859743685!3d17.499884201882473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d17.5315315!2d78.4360435!4m5!1s0x3bcb91a9c2cad321%3A0xb52e8e4d15ed61b5!2sFirst%20Floor%20Shop%2C%20My%20Marriage%20Bureau%2C%20No%201%2C%204-112%2C%20beside%20BBR%20Hospital%2C%20Ferozguda%2C%20Balanagar%2C%20Hyderabad%2C%20Telangana%20500042!3m2!1d17.4638994!2d78.4560065!5e0!3m2!1sen!2sin!4v1763023284641!5m2!1sen!2sin" width="400" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+  </div>
+  <p style="text-align:center; color:blue; margin-top:20px; font-size:14px;">© 2025 My Marriage Bureau. All Rights Reserved.</p>
+</footer>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<script>
+    
+   function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>
+<script>
+    document.getElementById('mobile-menu-button').addEventListener('click', function () {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+
+
+
+
+</body></html>
